@@ -1,3 +1,7 @@
+## 7.0.3 (2026-12-15)
+
+[SECURITY] Only skip the login request token for Shibboleth logins (reported by kta1kri, https://github.com/kta1kri)
+
 ## 6.2.0 (2023-03-29)
 
 [DOCS] Update BE_fetchUserIfNoSession description to include login_status parameter
